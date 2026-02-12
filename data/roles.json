@@ -1,0 +1,27 @@
+{
+    "Engineering": {
+        "role": "Engineer",
+        "groups": ["eng-team", "code-review"],
+        "applications": ["GitHub", "Jira", "AWS-Dev"]
+    },
+    "Support": {
+        "role": "Support Analyst",
+        "groups": ["support-team", "ticket-queue"],
+        "applications": ["Zendesk", "Jira"]
+    },
+    "Finance": {
+        "role": "Finance Analyst",
+        "groups": ["finance-team", "budget-review"],
+        "applications": ["SAP", "Excel Online"]
+    },
+    "IT": {
+        "role": "IT Admin",
+        "groups": ["it-ops", "infra-access"],
+        "applications": ["Azure AD", "ServiceNow", "AWS-Prod"]
+    },
+    "HR": {
+        "role": "HR Specialist",
+        "groups": ["hr-team", "people-ops"],
+        "applications": ["Workday", "BambooHR", "Excel Online"]
+    }
+}

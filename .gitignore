@@ -1,0 +1,20 @@
+# Logs (generated at runtime)
+logs/audit.log
+
+# Generated reports
+access_review_report.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.py[cod]
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

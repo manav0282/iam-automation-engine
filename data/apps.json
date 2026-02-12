@@ -1,0 +1,57 @@
+{
+    "GitHub": {
+        "description": "Source code repository and collaboration platform",
+        "sensitivity": "Standard",
+        "owner": "Engineering"
+    },
+    "Jira": {
+        "description": "Project management and issue tracking",
+        "sensitivity": "Standard",
+        "owner": "Engineering"
+    },
+    "AWS-Dev": {
+        "description": "Amazon Web Services - Development environment",
+        "sensitivity": "Elevated",
+        "owner": "Engineering"
+    },
+    "AWS-Prod": {
+        "description": "Amazon Web Services - Production environment",
+        "sensitivity": "Critical",
+        "owner": "IT"
+    },
+    "Zendesk": {
+        "description": "Customer support ticketing system",
+        "sensitivity": "Standard",
+        "owner": "Support"
+    },
+    "SAP": {
+        "description": "Enterprise resource planning and financial management",
+        "sensitivity": "Critical",
+        "owner": "Finance"
+    },
+    "Excel Online": {
+        "description": "Cloud-based spreadsheet application",
+        "sensitivity": "Standard",
+        "owner": "Finance"
+    },
+    "Azure AD": {
+        "description": "Identity and access management platform",
+        "sensitivity": "Critical",
+        "owner": "IT"
+    },
+    "ServiceNow": {
+        "description": "IT service management platform",
+        "sensitivity": "Elevated",
+        "owner": "IT"
+    },
+    "Workday": {
+        "description": "Human capital management and payroll",
+        "sensitivity": "Critical",
+        "owner": "HR"
+    },
+    "BambooHR": {
+        "description": "HR information system",
+        "sensitivity": "Elevated",
+        "owner": "HR"
+    }
+}
